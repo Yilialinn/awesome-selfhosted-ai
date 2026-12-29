@@ -2134,5 +2134,12 @@
     "repo": "madarco/agentbox",
     "category": "Coding Assistants",
     "description": "Runs Claude Code, Codex or other coding agents in parallel, each in an isolated container or VM."
+  },
+  {
+    "name": "AISIX",
+    "repo": "api7/aisix",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted Rust gateway that routes model requests across providers with failover and token limits.",
+    "rising": true
   }
 ]
